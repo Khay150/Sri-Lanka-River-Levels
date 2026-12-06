@@ -1,0 +1,47 @@
+{
+ "n_raw": 9035,
+ "duplicados_timestamp": 0,
+ "inicio": "2025-11-23 11:08:55+05:30",
+ "fin": "2026-12-07 02:03:04+05:30",
+ "mediana_min_entre_mediciones": 59.88333333333333,
+ "picos_aislados_descartados": 13,
+ "picos_descartados_fechas": [
+  "2025-11-26 (3.72 m)",
+  "2025-12-14 (4.94 m)",
+  "2025-12-18 (2.21 m)",
+  "2025-12-18 (0.00 m)",
+  "2026-01-25 (1.54 m)",
+  "2026-03-06 (2.42 m)",
+  "2026-04-05 (8.99 m)",
+  "2026-08-07 (2.93 m)",
+  "2026-08-07 (2.92 m)",
+  "2026-08-12 (0.65 m)",
+  "2026-08-26 (1.68 m)",
+  "2026-11-04 (2.21 m)",
+  "2026-11-30 (0.26 m)"
+ ],
+ "max_nivel_tras_limpiar": 10.21,
+ "horas_totales": 9088,
+ "horas_sin_dato": 403,
+ "horas_sin_dato_tras_interpolar": 33,
+ "dias_totales": 380,
+ "dias_validos": 378,
+ "espectro_horario_top_periodos_horas": [
+  3018.3,
+  4527.5,
+  2263.8,
+  1811.0,
+  1006.1,
+  1509.2
+ ],
+ "ratio_potencia_24h_vs_entorno": 17.53283633194776,
+ "ratio_24h_vs_pico_maximo": 0.004087019949840276,
+ "espectro_diario_top_periodos_dias": [
+  126.3,
+  189.5,
+  94.8,
+  75.8,
+  42.1,
+  63.2
+ ]
+}

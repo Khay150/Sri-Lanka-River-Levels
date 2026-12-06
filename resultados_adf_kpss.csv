@@ -1,0 +1,11 @@
+serie,n,regresion,ADF_estadistico,ADF_p,ADF_rezagos,KPSS_estadistico,KPSS_p,decision
+diaria,379,constante,-4.708,0.0001,3,0.796,0.01,Indefinida
+diaria,379,const+tendencia,-5.154,0.0001,3,0.155,0.0427,Indefinida
+"log(diaria + 0,1)",379,constante,-3.162,0.0223,5,1.046,0.01,Indefinida
+"log(diaria + 0,1)",379,const+tendencia,-4.169,0.005,3,0.176,0.025,Indefinida
+diaria diferenciada,378,constante,-8.759,0.0,11,0.048,0.1,Estacionaria
+diaria diferenciada,378,const+tendencia,-8.767,0.0,11,0.045,0.1,Estacionaria
+horaria sin ciclo diario,9055,constante,-6.461,0.0,33,2.471,0.01,Indefinida
+horaria sin ciclo diario,9055,const+tendencia,-6.981,0.0,33,0.425,0.01,Indefinida
+horaria (referencia),9055,constante,-6.095,0.0,36,2.471,0.01,Indefinida
+horaria (referencia),9055,const+tendencia,-6.593,0.0,36,0.425,0.01,Indefinida
