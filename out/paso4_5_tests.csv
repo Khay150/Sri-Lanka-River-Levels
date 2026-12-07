@@ -1,0 +1,12 @@
+serie,n,ADF_p,KPSS_p,decision
+nivel diario,379,0.0001,0.01,Indefinida
+diferencia 1,378,0.0,0.1,Estacionaria
+diferencia 2,377,0.0,0.1,Estacionaria
+MA7 centrada,379,0.0702,0.01,No estacionaria
+"MA7 centrada, diferenciada",378,0.0,0.1,Estacionaria
+FIR pasa bajos (15 coef.),379,0.0693,0.01,No estacionaria
+"FIR pasa bajos (15 coef.), diferenciada",378,0.0,0.1,Estacionaria
+IIR Butterworth orden 4,379,0.0814,0.01,No estacionaria
+"IIR Butterworth orden 4, diferenciada",378,0.0,0.1,Estacionaria
+FFT pasa bajos ideal,379,0.0009,0.01,Indefinida
+"FFT pasa bajos ideal, diferenciada",378,0.0,0.1,Estacionaria

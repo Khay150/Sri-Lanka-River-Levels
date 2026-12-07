@@ -1,0 +1,5 @@
+t,n_dias,media,mediana,p10,p90,pct_dias_sobre_5_2
+Inter-monzón 1 (mar-abr),61,0.78,0.63,0.42,1.24,0.0
+Inter-monzón 2 (oct-nov),69,3.34,3.02,1.77,5.02,8.7
+Monzón NE (dic-feb),96,1.16,0.82,0.53,2.15,1.04
+Monzón SO (may-sep),153,2.2,1.66,0.8,4.54,5.88

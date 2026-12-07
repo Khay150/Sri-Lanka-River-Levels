@@ -1,0 +1,16 @@
+{
+ "residuos": {
+  "Tendencia lineal (tiempo)": {
+   "Ljung_Box_p_lag10": 4.632414395728927e-152,
+   "acf1": 0.8214065711100259
+  },
+  "Regresión lineal con 7 rezagos": {
+   "Ljung_Box_p_lag10": 0.9955235006149672,
+   "acf1": -0.0006516782820428618
+  },
+  "ARIMA(1,1,2)": {
+   "Ljung_Box_p_lag10": 0.9827837203641419,
+   "acf1": 0.008983230131016765
+  }
+ }
+}
